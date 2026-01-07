@@ -1,0 +1,10 @@
+# UDP Webcam Server with Virtual Try-On - Python Dependencies
+
+# Core dependencies
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# Optional: for development and testing
+# Uncomment if needed
+# opencv-contrib-python>=4.5.0  # Additional OpenCV modules
+# Pillow>=8.0.0  # Image processing (alternative to cv2)
